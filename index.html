@@ -705,13 +705,13 @@
             <div class="account-copy-box">
               <div>
                 <div style="font-size: 0.78rem; color: var(--text-muted);">Číslo účtu (vedené přímo na Šimona Hájka):</div>
-                <div class="account-number" id="account-number">1234567890/0800</div>
+                <div class="account-number" id="account-number">115-2313330237/0100</div>
               </div>
               <button class="btn-copy" onclick="copyAccount()">Kopírovat účet</button>
             </div>
 
             <p class="legal-note">
-              Právní informace: Příspěvek je dobrovolným osobním darem fyzické osobě (§ 2055 občanského zákoníku) na pokrytí sportovních nákladů konkrétního hráče, nikoliv veřejnou sbírkou. Uvedením jména ve zprávě pro příjemce udělujete souhlas se zveřejněním na tomto webu. Pro firemní dárce rádi vystavíme darovací smlouvu.
+             Právní upozornění: Veškeré finanční příspěvky zaslané prostřednictvím této stránky jsou dobrovolnými osobními dary fyzické osobě (Šimon Hájek) na podporu její sportovní činnosti a účasti na turnajích dle § 2055 občanského zákoníku. Nejedná se o veřejnou sbírku ve smyslu zákona č. 117/2001 Sb. 
             </p>
           </div>
 
@@ -737,23 +737,37 @@
   </main>
 
   <footer>
-    <div class="container">
-      <div class="social-links">
-        <a href="#" target="_blank" rel="noopener">Facebook</a>
-        <a href="#" target="_blank" rel="noopener">Instagram</a>
-        <a href="mailto:info@simonhajek.cz">Kontakt / Darovací smlouvy</a>
-      </div>
-      <p>© <span id="year"></span> Šimon Hájek • Všechny příspěvky jsou využity na startovné a cestovní náklady.</p>
+  <div class="container">
+    <div class="social-links">
+      <a href="https://www.facebook.com/simon.hajek.568" target="_blank" rel="noopener noreferrer" style="display: inline-flex; align-items: center; gap: 6px;">
+        <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+          <path d="M22 12a10 10 0 1 0-11.56 9.88v-6.99H7.9V12h2.54V9.8c0-2.5 1.49-3.89 3.78-3.89 1.1 0 2.24.2 2.24.2v2.46h-1.26c-1.24 0-1.63.77-1.63 1.56V12h2.78l-.44 2.89h-2.34v6.99A10 10 0 0 0 22 12z"/>
+        </svg>
+        <span>Facebook</span>
+      </a>
+
+      <a href="TVUJ_ODKAZ_NA_INSTAGRAM" target="_blank" rel="noopener noreferrer" style="display: inline-flex; align-items: center; gap: 6px;">
+        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+          <rect x="2" y="2" width="20" height="20" rx="5" ry="5"></rect>
+          <path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"></path>
+          <line x1="17.5" y1="6.5" x2="17.51" y2="6.5"></line>
+        </svg>
+        <span>Instagram</span>
+      </a>
+
+      <a href="mailto:simon.hajek10@gmail.com">Kontakt / Darovací smlouvy</a>
     </div>
-  </footer>
+    <p>© <span id="year"></span> Šimon Hájek • Všechny příspěvky jsou využity na startovné a cestovní náklady.</p>
+  </div>
+</footer>
 
   <script>
-    const CONFIG = {
+    const CONFIG ={
       SHEET_ID: '1DnClGlmrnNK087QbrqYCi9ke9kgiiHA5RQDLU6qln8Y',
       SHEET_TOURNAMENTS: 'Turnaje',
       SHEET_PAYMENTS: 'Platby',
-      ACCOUNT_DISPLAY: '1234567890/0800',
-      IBAN: 'CZ6508000000001234567890',
+      ACCOUNT_DISPLAY: '115-2313330237/0100',
+      IBAN: 'CZ6501000001152313330237',
       SHOW_DONOR_AMOUNT: false
     };
 
